@@ -1,0 +1,7 @@
+interface:
+  display_name: "15秒运镜分镜"
+  short_description: "按固定模板输出15秒9:16分镜脚本"
+  default_prompt: "使用 $video-15s-storyboard 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
